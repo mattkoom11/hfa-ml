@@ -33,6 +33,7 @@ COLUMNS = {
     "Condition": "condition_raw",
     "Donor": "donor_raw",
     "Email": "email",
+    "Photographed": "photographed",
 }
 PII_COLUMNS = ["donor_raw", "donor_name", "donation_date_text", "email"]
 CONDITIONS = {"excellent", "very good", "good", "fair", "poor"}
