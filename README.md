@@ -5,10 +5,14 @@ recommender and semantic search planned in the vault page
 `wiki/concepts/archive-recommender-ml-plan.md`. This repo covers Phase 0 (data
 foundation) so far.
 
-**Private.** The source spreadsheet holds donor names and emails, and the
-collection data and photos belong to UVA. Everything under `data/` is
-git-ignored. Only `collection_full.parquet` keeps donor columns; it exists for
+**The code is public; the data is not.** The source spreadsheet holds donor
+names and emails, and the collection data and photos belong to UVA.
+Everything under `data/` is git-ignored and must never be committed. Only `collection_full.parquet` keeps donor columns; it exists for
 the CollectiveAccess import, and nothing in the ML work reads it.
+
+**Maintaining the Archive's system?** The handover handbook (in the Archive's
+private `ca-host` repository, `handbook/`) explains how this repo fits with
+CollectiveAccess and the website; chapter 16 covers search and recommendations.
 
 ## Setup
 
